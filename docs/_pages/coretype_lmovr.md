@@ -19,7 +19,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Uninhibited Brain** | **5R-to-1L** | "Discovery" |
-| **Permissive Heart** | **4V-to-2M** | "Palliation" |
+| **Recipient Heart** | **4V-to-2M** | "Palliation" |
 | **Body Type** | **Uninhibited-Recipient 3O** | "Subservience" |
 | **Objection De-Elevation** | **2M-to-5R** | "Pastiche" |
 | **Subjection De-Elevation** | **1L-to-4V** | "Melancholy" |

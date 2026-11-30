@@ -19,7 +19,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Uninhibited Brain** | **5L-to-1R** | "Commotion" |
-| **Permissive Heart** | **4V-to-2M** | "Palliation" |
+| **Recipient Heart** | **4V-to-2M** | "Palliation" |
 | **Body Type** | **Uninhibited-Recipient 3O** | "Subservience" |
 | **Objection De-Elevation** | **1R-to-2M** | "Enthusiasm" |
 | **Subjection De-Elevation** | **4V-to-5L** | "Peril" |

@@ -19,7 +19,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Impervious Brain** | **5L-to-3R** | "Gluttony" |
-| **Permissive Heart** | **4V-to-2M** | "Palliation" |
+| **Recipient Heart** | **4V-to-2M** | "Palliation" |
 | **Body Type** | **Recipient-Impervious 1O** | "Strategy" |
 | **Objection De-Elevation** | **2M-to-3R** | "Piracy" |
 | **Subjection De-Elevation** | **4V-to-5L** | "Peril" |

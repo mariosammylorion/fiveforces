@@ -19,7 +19,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Authentic Brain** | **3L-to-1R** | "Pedagogy" |
-| **Permissive Heart** | **4V-to-2M** | "Palliation" |
+| **Recipient Heart** | **4V-to-2M** | "Palliation" |
 | **Body Type** | **Authentic-Recipient 5O** | "Duplicity" |
 | **Objection De-Elevation** | **1R-to-2M** | "Enthusiasm" |
 | **Subjection De-Elevation** | **3L-to-4V** | "Pedantism" |

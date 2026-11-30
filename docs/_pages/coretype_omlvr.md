@@ -19,7 +19,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Impervious Brain** | **5R-to-3L** | "Possession" |
-| **Permissive Heart** | **4V-to-2M** | "Palliation" |
+| **Recipient Heart** | **4V-to-2M** | "Palliation" |
 | **Body Type** | **Recipient-Impervious 1O** | "Strategy" |
 | **Objection De-Elevation** | **2M-to-5R** | "Pastiche" |
 | **Subjection De-Elevation** | **3L-to-4V** | "Pedantism" |
