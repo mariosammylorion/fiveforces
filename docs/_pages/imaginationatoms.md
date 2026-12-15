@@ -12,23 +12,19 @@ toc_sticky: true
 
 &lt;Lorem ipsum dolor...&gt;
 
-## 1M Accents
+## Public 1M (1M-2) / "Inventor"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Public 1M (1M-2) / "Inventor"
+## Authentic 1M (1M-3) / "Visionary"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Authentic 1M (1M-3) / "Visionary"
+## Processed 1M (1M-4) / "Designer"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Processed 1M (1M-4) / "Designer"
-
-&lt;Lorem ipsum dolor...&gt;
-
-### Uninhibited 1M (1M-5) / "Brainstormer"
+## Uninhibited 1M (1M-5) / "Brainstormer"
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -36,25 +32,21 @@ toc_sticky: true
 
 &lt;Lorem ipsum dolor...&gt;
 
-Perhaps one of the most common expressions of 2M in both real-life persons and fictional characters is their tendency to hop on the bandwagon of popular trends. If there is a new trend, idea, or meme that is gaining traction, the Consumer will most likely embrace this idea without a second thought. And so, there is a crucial difference between those that have 1M or 2M: **Revolutionaries are trend *setters*, while Consumers are trend *followers*.**
+Perhaps one of the most common expressions of 2M in both real-life persons and fictional characters is their tendency to hop on the bandwagon of popular trends. If there is a new trend, idea, or meme that is gaining traction, the 2M user will most likely embrace this idea without a second thought. And so, there is a crucial difference between those that have 1M or 2M: **1M types tend to be trend *setters*, while 2M types tend to be trend *followers*.**
 
-## 2M Accents
-
-&lt;Lorem ipsum dolor...&gt;
-
-### Public 2M (2M-1) / "Promoter"
+## Public 2M (2M-1) / "Promoter"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Natural 2M (2M-3) / "Loyalist"
+## Natural 2M (2M-3) / "Loyalist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Recipient 2M (2M-4) / "Follower"
+## Recipient 2M (2M-4) / "Follower"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Permissive 2M (2M-5) / "Dilettante"
+## Permissive 2M (2M-5) / "Dilettante"
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -62,23 +54,19 @@ Perhaps one of the most common expressions of 2M in both real-life persons and f
 
 &lt;Lorem ipsum dolor...&gt;
 
-## 3M Accents
+## Authentic 3M (3M-1) / "Futurist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Authentic 3M (3M-1) / "Futurist"
+## Natural 3M (3M-2) / "Mastermind"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Natural 3M (3M-2) / "Mastermind"
+## Private 3M (3M-4) / "Daydreamer"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Private 3M (3M-4) / "Daydreamer"
-
-&lt;Lorem ipsum dolor...&gt;
-
-### Impervious 3M (3M-5) / "Eccentric"
+## Impervious 3M (3M-5) / "Eccentric"
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -86,23 +74,19 @@ Perhaps one of the most common expressions of 2M in both real-life persons and f
 
 &lt;Lorem ipsum dolor...&gt;
 
-## 4M Accents
+## Processed 4M (4M-1) / "Pessimist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Processed 4M (4M-1) / "Pessimist"
+## Recipient 4M (4M-2) / "Alarmist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Recipient 4M (4M-2) / "Alarmist"
+## Private 4M (4M-3) / "Catastrophist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Private 4M (4M-3) / "Catastrophist"
-
-&lt;Lorem ipsum dolor...&gt;
-
-### Deficient 4M (4M-5) / "Stoic"
+## Deficient 4M (4M-5) / "Stoic"
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -110,22 +94,18 @@ Perhaps one of the most common expressions of 2M in both real-life persons and f
 
 &lt;Lorem ipsum dolor...&gt;
 
-## 5M Accents
+## Uninhibited 5M (5M-1) / "Reactionary"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Uninhibited 5M (5M-1) / "Reactionary"
+## Permissive 5M (5M-2) / "Purist"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Permissive 5M (5M-2) / "Purist"
+## Impervious 5M (5M-3) / "Luddite"
 
 &lt;Lorem ipsum dolor...&gt;
 
-### Impervious 5M (5M-3) / "Luddite"
-
-&lt;Lorem ipsum dolor...&gt;
-
-### Deficient 5M (5M-4) / "Laggard"
+## Deficient 5M (5M-4) / "Laggard"
 
 &lt;Lorem ipsum dolor...&gt;

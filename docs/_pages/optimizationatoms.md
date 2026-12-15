@@ -6,217 +6,218 @@ toc_label: Optimization Atoms and Body Types
 toc_sticky: true
 ---
 
-&lt;Lorem ipsum dolor...&gt;
+**(Page is only partially completed but provides all relevant information to understand basic theory behind the idea. Will be expanded later.)**
 
-**Unorganized thoughts**
-- Positions determine the self-perception of the Force in it as well as how the individual perceives others' expressions of the Force
-  - Therefore, if an expressive Force (R, L, M, V) is missing in the position, we can determine that the individual lacks a conscious process for the expression of the position
-    - Therefore, in this lacking, the psyche and Optimization transforms it into a new expression of self-image and perception of others that isn't for one specific area, but for the individual as a whole
-- Depending on what types of Human Units the individual has, it can result in three different Body Types for each Optimization atom
-  - We can separate these into the labels of coretype, neotype, and countertype based on how well they fit the "traditional" or "expected" expressions of the Atom
-    - This is directly borrowed from Enneagram theory, lol
+I know I have stated this several times before, but Optimization is the most important Force in the entire psyche. This one Force, which is the sole one of the Body, is the true driver of our decision-making and overall personality. By directly interacting with the Brain and the Heart, it creates a relationship with all three that greatly varies between Optimization Atoms. I know I've been edging y'all with what all of this could possibly entail, to put it one way, and so finally I share exactly how this mechanism works.
+
+This is a quick recap: positions are what creates different self-perceptions that people have with each of the Expressive Forces. Two of these perceptions involve one's own skills with the Force (Self or Others Source?), and how the individual reacts when they see others express this Force (Outward or Inward Direction?). And now, recall that Optimization typically serves as a "dummy variable" to people who are inexperienced with typing in the Five Forces system, as it contains no expression of its own.
+
+Where am I going with this? Well, if any Expressive Force (Reality, Logic, Imagination, or Valuation) is missing in any particular position, wouldn't it be fair to say that **the individual lacks a conscious process for the expression of this position?** For instance, that 1O types lack a Force they are confident enough to share to the world, or that 4O types lack a Force they are insecure about? This, my friends, is what Optimization *truly* entails. In this lacking, the psyche and Optimization transforms itself into a new expression, one of self-image and perception of others that isn't for one specific area, but for the individual as a whole.
+
+Therefore, we can finally say that Optimization involves two concepts:
+1. **Overall Self-Perception:** This is what the individual thinks of themselves as a complete whole, or, their **self-image**. In this, they are either secure about themselves, insecure, or switch between the two.
+2. **How Others See Themselves:** This is what others see or think of the individual as, or **the perception of the self through others**. In this, they either care about how others perceive them, do not care, or switch between the two.
+
+The different combinations of these two concepts produce the psyche's **Body Type**. While the Brain and the Heart tackle the analytical and emotional aspects of life respectively, the Body determines one's overall quality of life and how they strive to improve it. I have stated earlier that the Expressive Forces could be perceived as the "what" and "why" and Optimization as the "how", but now I say that such view is inaccurate. In truth, Expressive Forces solely comprise of the "what", while Optimization is the "why". The other two Human Units signify how the psyche functions, while the Body gives the psyche a *motivation* behind these functions.
+
+You have probably gathered that there are exactly five Optimization Atoms, and you are correct. However, we can *further* divide these into further groups! For the Brain and the Heart, their two Atoms *always* contain a common function group between them. Therefore, depending on these function groups and how they combine, it results in three different Body Types for each Optimization Atom. In addition, each Atom has a core expression despite not having its own by itself, so we can also give them the labels of *coretype*, *neotype*, and *countertype*, based on how well they fit the "traditional" or "expected" expressions of the Atom.
+
+Though each Optimization Atom uses the same labels as all the other Expressive Atoms, these labels run contrary to expectations. For example, Mutual Optimization results in a psyche that has no Force confident enough to share information to the outside, giving the entire psyche a Withdrawn demeanor...and vice versa! Therefore, it is expected that these labels actually signify the *opposite* expression of its usual self.
+
+&lt;Lorem ipsum dolor...&gt;
 
 # 1O - Mutual Optimization / "Compensator"
 
+Mutual Optimization, or 1O, creates a gap where a Mutual Atom is supposed to be. With this, we can say that individuals with 1O lack an expressive Atom for a Force they are confident enough in to share with the world. This creates a sense of reservation within the individual, as they have almost no connection to the outside world besides their Selfless Force. Their lack of confidence, therefore, makes them insecure in their self-image, while their perception of how others perceive them can sway either way.
+
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Compensators lack an expressive Atom for a Force they are confident enough in to share; this makes them insecure and less confident in their self-image
-  - They "compensate" for their poor self-image by outwardly validating it through others
-- Self-Image: Insecure
-- Others-Perception: Either cares or doesn't care about how others perceive them
+Types with 1O "compensate" for their poor self-image by outwardly validating it through other individuals, groups, ideologies, or other outside things. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Permissive-Private 1O / "Curation" (Coretype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Much like how a social media user curates their social media feed to get only things they like on their Recommended page, individuals curate their hunger for outside influence to only receive information that they enjoy
-- They compensate for their poor self-image by actively seeking out information and knowledge that validates who they are...that is, that it's OK for them to have a poor self-image
+Much like how a social media user curates their social media feed to get only things they like on their Recommended page, individuals with Curation curate their hunger for outside influence to only receive information that they enjoy. Thus, their compensation takes the form of actively seeking out information and knowledge that validates who they are. This is not, however, a method to get better, but as a method to assure them that it's OK to be broken, and that it's OK to be unhealthy. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Recipient-Impervious 1O / "Strategy" (Neotype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Individuals with Strategy subconsciously strategize their deference in order to get what their Impervious Unit wants
-- They compensate for their poor self-image by latching onto a cause in the hopes that it can boost their confidence
-  - They don't necessarily seek to be validated, moreso they cling onto their chosen belief system (or whatever) in the hopes it can change their lives for the better
+Individuals with Strategy subconsciously strategize their deference in order to get what their Impervious Unit wants. Their compensation, therefore, involves *reluctantly* latching onto a cause in the hopes that it can boost their overall confidence. They don't necessarily seek to be validated like those with Curation. Instead, they cling onto a chosen framework or belief system so that it could change their lives for the better. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
+
+It is important to note, however, that because one of their Human Units is Recipient, it still attaches itself to outside frameworks reluctantly. If the individual had a say in the matter, they would not need to do so. But the individual feels as if they have no choice but to employ a last resort strategy in order to validate themselves and find their place in the world. Hence the name! &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Natural-Deficient 1O / "Confidence" (Countertype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Individuals with Confidence often appear, well...confident on the outside
-- They compensate for their poor self-image by emphasizing their Natural Unit to put up a veneer of confidence, making them seem more secure in their self-image than they actually are
-- This 1O subtype is the least like traditional 1O, hence this being the countertype
-  - This type can appear to be another Body Type, including 2O or 4O...but make no mistake: beneath their confident demeanor is an insecure self-image
+Individuals with Confidence often appear, well...confident on the outside. Thus, they compensate for their poor self-image by emphasizing and flaunting their Natural Unit to put up a veneer of confidence, making it *seem* like they have it all together. But in actuality, they don't. &lt;Lorem ipsum dolor...&gt;
+
+This makes this Body Type least like the traditional expression of 1O, hence it being the countertype. In fact, it can even appear to be another Body Type, most notably any 2O or 4O type...but make no mistake: beneath their confident demeanor is a broken man. &lt;Lorem ipsum dolor...&gt;
 
 # 2O - Selfless Optimization / "Impenitent"
 
-&lt;Lorem ipsum dolor...&gt;
-
-Because the Selfless position is occupied by a dummy variable in these individuals, they lack a tangible, expressive force that exhibits the core characteristic of deference. As a result, it can be stated that they do not defer to anyone for anything. This causes some unique characteristics in all 2O types, but most notably, this makes these individuals largely unconcerned with how they are viewed in the eyes of others. They tend to do things completely on their own whim, uncaring about how they are perceived, making for some pretty selfish individuals if unhealthy enough.
+Selfless Optimization, or 2O, creates a gap where a Selfless Atom is supposed to be. With this, they lack a tangible, expressive force that exhibits the core characteristic of deference. As a result, it can be stated that they do not defer to anyone for anything. This causes some unique characteristics in all 2O types, but most notably, this makes these individuals largely unconcerned with how they are viewed in the eyes of others. They tend to do things completely on their own whim, uncaring about how they are perceived, making for some pretty selfish individuals if unhealthy enough. Meanwhile, their self-image can sway either way.
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Because Impenitents don't care about how others perceive them, this gives them a special behavior that they implement that may degrade their self-image, yet this gives them no worry
-- "Manipulation" is a key word of this Atom; it is a manipulation of other people (except for one subtype)
-- Self-Image: Either secure or insecure about their self-image
-- Others-Perception: Doesn't care how others perceive them
+Because 2O types don't care about how others perceive them, this gives them a special behavior that they implement that may degrade their self-image, yet this gives them no worry: **manipulation**. This is perhaps the sole defining word of this entire Atom. Manipulation is how they get whatever they want, and this action can even result in dark or even evil behaviors. This is because since they do not care about others' views on them, they feel it is their right to do whatever they want in life, including doing whatever they want to advance and further their own goals and desires. This is primarily though the manipulation of other people, save for one type (which we will get to later).
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Authentic-Deficient 2O / "Obstruction" (Coretype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- The special behavior that these individuals exhibit is a "relegation" of duties that involve their Deficient Units to others in the form of a "manipulative helplessness"
-  - "You do this for me" kind of stuff
-- Called Obstruction because the individual feels as though they don't *have* to be skilled in their Deficient Unit since they don't care what others think, thus obstructing their ability to get anything meaningful done with said Unit
+Individuals with Obstruction exhibit manipulation through a "relegation" of duties that involve their Deficient Units to others in the form of manipulative helplessness. Whenever they feel stuck with a problem that must involve their Deficient Unit, they are quick to turn to others and be like, "Hey, you! Do this for me, willya?" This is called Obstruction because the individual feels as though they don't *have* to be skilled in their Deficient Unit since they don't care what others think, thus obstructing their ability to get anything meaningful done with said Unit.
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Uninhibited-Private 2O / "Bravado" (Neotype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- The special behavior that these individuals exhibit is a bold and dynamic facade that masks who they truly are on the inside, thus preventing them from building any meaningful connections
-  - "You don't deserve to know the *real* me" kind of stuff
+Individuals with Bravado exhibit manipulation thanks to a bold and dynamic façade that masks who they truly are on the inside, thus preventing them from building any meaningful connections. It's as if the individual says to the world: "You don't deserve to know who I truly am." &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Processed-Impervious 2O / "Industriousness" (Countertype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- The special behavior that these individuals exhibit is a "springing" into action whenever their Impervious Unit feels threatened in any kind of way
-  - This body type is the countertype because it seems like they aren't exhibiting this behavior to be manipulative...they may not be manipulative to other people, but they are manipulative of their *environment*
+Individuals with Industriousness do not exhibit manipulation in the traditional way, hence this being the countertype. While other 2O types are manipulators of people, this type is a manipulator of *environments*. Whenever their Impervious Unit is feeling threatened, even if there is no threat, they "spring" into action, changing up their environment in any way to make the danger pass. How far these individuals will go to do so is great, and it may even involve hurting themselves or other individuals. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 # 3O - Egocentric Optimization / "Primper"
 
+For 2O types, the lack of a tangible Selfless Force gave way to an indifference with how they are perceived by others. Egocentric Optimization, or 3O, creates a gap where an Egocentric Atom is supposed to be. Because they have no expressive Egocentric Force, they do not exhibit any complete selfishness with any one Force, to the point of neither not sharing it nor seeing others who are not with them a lost cause.
+
+And so, the opposite occurs: 3O types spend a great deal of energy just to perfect their self-image and how others perceive them. They want to be seen in an image that they themselves favor in the eyes of others, and so they work hard to build a persona that may not actually exhibit who they actually are. They can be called "primpers" of this persona, as they are constantly working night and day to perfect it and get it just right. Their own actual self-image, however, can sway either way.
+
 &lt;Lorem ipsum dolor...&gt;
 
-For Impenitents, the lack of a tangible Selfless Force gave way to an indifference with how they are perceived by others. Because Primpers have no expressive Egocentric Force, they are not self-confident in anything to the point of not sharing it. And so, the opposite occurs: Primpers spend a great deal of energy just to perfect their self-image and how others perceive them. They want to be seen as good in the eyes of others, and so they work hard to build a sense of humility and goodness that may not actually be in them.
-
-&lt;Lorem ipsum dolor...&gt;
-
-**Unorganized thoughts**
-- Primpers spend a lot of time "primping" their own self-image, hence the name
-- Self-Image: Either secure or insecure about their self-image
-- Others-Perception: Cares about how others perceive them
-  - Wants others to perceive them in an image they favor
+It is important to note this for 3O types: **they do not always want to be seen as necessarily good people!** In fact, there have been several 3O representatives, both real and fictional, what *want* to be seen as evil! This is because they simply want others to see them how *they themselves want to be seen as*, not necessarily an image that would be favorable to society. &lt;Lorem ipsum dolor...&gt;
 
 ## Public-Deficient 3O / "Humility" (Coretype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Individuals with this Body Type "primp" their own self-image by making it seem like they are humble and modest individuals, when in actuality, it is a "humility" born of selfishness
+Individuals with Humility "primp" their own self-image by making it seem like they are inexperienced individuals thanks to their Deficient Unit, when in actuality, it is actually a "humility" born of selfishness! &lt;Lorem ipsum dolor...&gt;
 
 ## Uninhibited-Recipient 3O / "Subservience" (Neotype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Individuals with this Body Type "primp" their own self-image by appearing faithful to a certain cause or ideal, thus making it seem like they are trustworthy when in actuality, they might not be
-- Zealous and unapologetic defenders of the outside systems/opinions/morals they adopted
-  - "I'm gonna share this with you whether you like it or not!"
+Individuals with Subservience "primp" their own self-image by appearing faithful to a certain cause or ideal, thus making it seem like they are trustworthy when in actuality, they might not be. They become zealous and unapologetic defenders of the outside systems,opinions, or morals they adopted, taking on a stance that might be like: "I'm gonna share this with you whether you like it or not!" &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
+
+I hope that you've noticed that this subtype has a Recipient Unit, which is a reluctant follower of outside systems or ideals. And you are right to notice this! At the end of the day, individuals with Subservience feel as if they have no other choice but to appear trustworthy to *anyone* or *anything*, even authority figures that may seem completely immoral or illegal. They are completely desperate for trust and security, so much so that they are willing to sacrifice everything just to be faithful to *someone*, in the hopes that they will be loved and cared for.
 
 ## Processed-Permissive 3O / "Diligence" (Countertype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Individuals with this Body Type "primp" their own self-image by appearing hardworking and diligent, thus building up a good work ethic
-- Individuals with "Diligence" take time to process *every single input* they receive, which has no filter by the way
-  - ALL input is subject to time and mental energy to process
-- "I'll have to think about it," except unironically and all the damn time
-- Individuals of this Body Type do NOT do well in ANY kind of sudden or fast-paced situations and environments
-  - They might freeze up or panic due to them having to process too many things at once
-    - Actually, they might be able to, but they chose not to
-- This Body Type is the countertype because it doesn't appear that they project themselves to be something that they aren't; it seems like they *want* to be more diligent and hardworking
-  - And yet, they don't want to do it for the sake of just doing it; they're concerned about their image
-  - Actually works towards what they want their image to be
+Individuals with Diligence "primp" their own self-image by appearing hardworking and diligent, thus building up a good work ethic...when in actuality, they might not be hard workers. Except, there is a bit of doubt to this last claim. The reason that Diligence is the countertype is because that these individuals actually *try* to be the very thing they project themselves as. At least, it *appears* that way. But remember: they don't do this merely for the sake of doing it; they're concerned about their image first and foremost. But because they put in more effort into their image compared to other 3O types, it results in different, more unique behaviors.
+
+In particular, individuals with Diligence take time to process *every single input* they receive. This is due to the combination of their Processed Unit, which is constantly perfected, and their Permissive Unit, which takes in all kinds of input without filter. This results in a psyche that has to process every little thing that comes into it, from major life decisions to even simple things like what to wear or what to eat. This subtype embodies the phrase "I'll have to think about it," except it applies unironically and all the damn time.
+
+On a related note, individuals with Diligence do **not** do well in **any** kind of sudden or fast-paced situations and environments. Because a ton of information is being presented to them all at once, it causes their psyche to overload, potentially causing them to freeze up, panic, or even crash. The best metaphor I can describe this with is an overloaded computer system having to do too many tasks at once, ultimately ending in the blue screen of death and causing you to have to reboot it. &lt;Lorem ipsum dolor...&gt;
 
 # 4O - Withdrawn Optimization / "Commander"
 
-&lt;Lorem ipsum dolor...&gt;
+Withdrawn Optimization, or 4O, creates a gap where a Withdrawn Atom is supposed to be. Because the Withdrawn Atom is one of pain, suffering, and insecurity, a psyche without it completely lacks that pain. Therefore, it is fair to say that, maybe, 4O types are insecure about absolutely *nothing*. Therefore, those with 4O are completely confident in their own self-image, and what's more, these individuals feel it is absolutely necessary to boost themselves in the world and show their confidence and lack of insecurity.
 
-**Unorganized thoughts**
-- Because they lack an Atom that can give them insecurity, they are completely confident in their own self-image, and feel it is necessary to boost themselves in the world and show their confidence
-- Self-Image: Secure about their self-image
-- Others-Perception: Either cares or doesn't care about how others perceive them
-  - Either 4O individuals completely don't care about how others perceive them ("live and let live" style)...or because they have a confident self-image, they may interact with the world in an "I will force you to like me" kind of way
+Just like other Optimization Atoms, the other main component can sway either way, so 4O can either care or not care about what others think of them. But it is important to note that the manner in which this occurs is unique compared to other Atoms. When a 4O user doesn't care about what others think of them, it results in a "live and let live" demeanor that is incredibly authentic and unable to be swayed by public opinion. But 4O users who do care interact with the world in an "I will *force* you to like me" kind of way, where they demand the utmost respect just because of who they are as people.
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Uninhibited-Natural 4O / "Dynamism" (Coretype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Most outwardly bold and dynamic Body type, completely unapologetic about anything
-  - This is incredibly obvious that this is a 4O type; this is what most people think of when they think of these individuals
-- "I reserve the right to express myself boldly"
+Dynamism is the most outwardly bold and dynamic Body Type out of all of them, and is completely unapologetic about everything they do. In fact, this is the Body Type that comes to mind when people think of 4O. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Authentic-Permissive 4O / "Tension" (Neotype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Because of the individual's self-confidence, they are able to appear as if they can be contradictory with themselves however they please, including indulging in things that may go against their Authentic Unit
-  - May appear to be a 5O individual at first, but keep in mind: these individuals are self-assured in their image unlike 5O users, who fluctuate between self-confidence and insecurity
-- "I reserve the right to be a hypocrite"
+Because of these individuals' self-confidence, they are able to appear as if they can be contradictory with themselves however they please, including indulging in things that may go against their Authentic Unit. With this, they may appear to be 5O individuals at first (after all, 5O is built on hypocrisy), but keep in mind: these individuals are self-assured in their image unlike 5O users, who fluctuate between self-confidence and insecurity.
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Public-Impervious 4O / "Superficiality" (Countertype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-The following is a metaphor for what best describes this subtype. Imagine a museum display featuring some object inside an unopenable, clear glass container. Because it is clear, you know for certain there is an object inside, that it exists, and that you can see it. There may also be some accompanying text near this display that describes the object and its importance.
-
-And yet despite you knowing that it exists and that you can see it, you cannot touch it. You cannot know what it feels like. You cannot smell or taste it. And you absolutely cannot claim it as yours, or take it home for yourself. It eternally belongs to the museum, where they keep it safe right in that glass container.
-
-This, my friends, is what Superficiality entails. It's almost like this subtype signifies a "dark side" to the overall personality, especially if unhealthy. You can clearly tell that this characteristic is there, and you can see it for yourself, but you will never know, experience, or possess it. If Superficiality had a motto, it would be: "You can look, but you can't touch."
+The following is a metaphor for what best describes this subtype. Imagine a museum display featuring some object inside an unopenable, clear glass container. Because it is clear, you know for certain there is an object inside, that it exists, and that you can see it. There may also be some accompanying text near this display that describes the object and its importance. And yet despite you knowing that it exists and that you can see it, you cannot touch it. You cannot know what it feels like. You cannot smell or taste it. And you absolutely cannot claim it as yours, or take it home for yourself. It eternally belongs to the museum, where they keep it safe right in that glass container. This, my friends, is what Superficiality entails. It's almost like this subtype signifies a "dark side" to the overall personality, especially if unhealthy. You can clearly tell that this characteristic is there, and you can see it for yourself, but you will never know, experience, or possess it. If Superficiality had a motto, it would be: "You can look, but you can't touch."
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- This Body Type is the countertype because it makes it appear as if they are insecure in their self-image by putting their Impervious Unit behind a glass box
-  - In actuality, they *are* confident, they just don't want others to touch it
-- "I reserve the right to keep this to myself"
+Superficiality is the countertype because it makes it appear as if they are insecure in their self-image by putting their Impervious Unit behind a glass box. In actuality, they *are* confident, they just don't want others to touch it. &lt;Lorem ipsum dolor...&gt;
 
 # 5O - Apathetic Optimization / "Double Agent"
 
+Apathetic Optimization, or 5O, creates a gap where an Apathetic Atom is supposed to be. If each Optimization Atom runs contrary to the usual expression of the labels assigned to them, what could possibly be the opposite of apathy? Full interest and concern, of course! With no Atom to occupy the spot with no energy, each and every gear of the psyche is turned on. There is full, undivided attention to all four Expressive Forces, with no time for breaks and no energy left for any other aspect.
+
+A situation like this is incredibly overwhelming for the psyche. With no energy left for any other function, burnout is inevitable, which can result in devastating crashes that leave the individual completely incapable of anything. This volatility also results in the individual constantly fluctuating on self-image and others' perception of them. One day, they might think of themselves highly, while the next day, they simply want to crawl in a hole and die. They might not care what others think of them one moment, but the instant that something goes wrong, they consider themselves unworthy of being loved.
+
+Think of all this like a computer system that you initially assigned to do everything you want: play games, do taxes, listen to music, the whole song and dance. Having to download so many programs just to accomodate all of them takes a toll in the form of no space left for any other function. Naturally, the right thing to do in this situation is to delegate different functions to different devices. For instance, leaving your computer to simply do taxes, while you play games on a dedicated video game console and listen to music on a basic MP3 player. By doing this, you are splitting up all of your duties to different devices, or areas.
+
+This works the exact same way for 5O types; with so much energy bouncing about and fluctuating so much, the psyche has no choice but to split the Brain and Heart to completely separate areas of life. These two areas *never* intersect with each other, lest the psyche breaks down and crashes. By separating these duties, the psyche is allowed to dedicate part of its energy to one part of life, and another part to another, forming the basis of a **psychological double life** that the individual possesses.
+
+5O types are *the* very definition of walking contradictions. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
-It is of note that **the mechanism and nature of 5O is inherently contradictory.**
+It is of note that the very nature of 5O is contradictory and hypocritical. In fact, its entire structure is built around hypocrisy, and this is something that is completely unconscious to them. 5O types cannot help but be hypocrites, not only in their views but also with their lives. &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Self-Image: Either secure or insecure about their self-image
-- Others-Perception: Either cares or doesn't care about how they're perceived by others
-- These things fluctuate wildly; one day they might give one answer, but another day they might say a different answer
-  - Because they fluctuate in their self-image and perception of others, the individual feels as if they have no choice but to delegate these feelings to two areas of life, separating them so that they don't feel overwhelmed
+&lt;Lorem ipsum dolor...&gt;
+
+There is one very important thing I would like to go over to clear up any confusion one might have with 5O: remember, the 5O's double life is purely psychological. **Just because an individual has 5O does NOT mean that they possess a literal double life!** It is a very common occurrence, but is absolutely not a requirement. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Authentic-Recipient 5O / "Duplicity" (Coretype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Duplicity is a *separation of life*, making two completely different and distinct halves where one is Authentic and the other is Recipient
-- This is what most people think of when they think of 5O, hence this being the coretype; *literal* definition of a double life
+Duplicity is perhaps *the* subtype that comes to mind when most people think of 5O, as it wholly fits the literal definition of a double life. It is a *separation of life itself*, making two completely different and distinct halves where one is Authentic and the other is Recipient. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Public-Private 5O / "Secrecy" (Neotype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-Recall that a museum display metaphor was used to describe the 4O body type "Superficiality." We can expand upon this further by introducing a display right next to that one, except this time, the glass container is replaced by a jet black box. When you look at this display, you only see the box. You cannot see what is inside of it, no matter how hard you try. You don't even know if there even *is* anything in the box, for that matter. So not only can you not touch it, smell it, or take it home or call it yours, you can't even see it or even know for sure it even exists in the first place. So in essence, while Superficiality and Secrecy both entail something you cannot have for yourself, only Secrecy gets away with not even being known.
+Secrecy is a *separation of the self*, making two different personas, one public and one private. &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Secrecy is a *separation of self*, making two different personas, one public and one private
+&lt;Lorem ipsum dolor...&gt;
+
+Recall that a museum display metaphor was used to describe the 4O body type Superficiality. We can expand upon this further by introducing a display right next to that one, except this time, the glass container is replaced by a jet black box. When you look at this display, you only see the box. You cannot see what is inside of it, no matter how hard you try. You don't even know if there even *is* anything in the box, for that matter. So not only can you not touch it, smell it, or take it home or call it yours, you can't even see it or even know for sure it even exists in the first place. So in essence, while Superficiality and Secrecy both entail something you cannot have for yourself, only Secrecy gets away with not even being known.
+
+&lt;Lorem ipsum dolor...&gt;
 
 ## Processed-Natural 5O / "Specialization" (Countertype)
 
 &lt;Lorem ipsum dolor...&gt;
 
-**Unorganized thoughts**
-- Specialization is a *separation of tasks*, delegating tasks that require no effort and those that require more effort to separate areas
-- In one area of life, the individual naturally comes to decisions and is always in flow; and in the other, the individual needs time and often struggles
-- This is the countertype because it doesn't appear to lead to a "double life" of sorts; these individuals can be easily confused with other types
+Specialization is a *separation of tasks*, delegating tasks that require no effort and those that require more effort to separate areas. In one area of life, the individual naturally comes to decisions and is always in flow due to the Natural Unit; and in the other, the individual needs time and often struggles due to their Processed Unit. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
+
+Specialization is the countertype because it seems to go against the traditional definition of a psychological double life. In fact, these individuals can be easily confused with other types. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
