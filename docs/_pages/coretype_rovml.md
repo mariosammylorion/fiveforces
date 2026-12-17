@@ -8,6 +8,8 @@ toc_sticky: true
 
 # At a Glance
 
+## Atoms
+
 | **ATOM** | **ATOM SUBTYPE** | **NICKNAME** |
 |:--------:|:----------------:|:------------:|
 | **1R**<br>Mutual Reality | **1R-5**<br>Uninhibited 1R | "Chronicler" |
@@ -15,6 +17,8 @@ toc_sticky: true
 | **3V**<br>Egocentric Valuation | **3V-4**<br>Private 3V | "Outcast" |
 | **4M**<br>Withdrawn Imagination | **4M-3**<br>Private 4M | "Catastrophist" |
 | **5L**<br>Apathetic Logic | **5L-1**<br>Uninhibited 5L | "Renegade" |
+
+## Interactions
 
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
@@ -25,12 +29,7 @@ toc_sticky: true
 | **Subjection De-Elevation** | **3V-to-5L** | "Selfishness" |
 | **Motivation** | **β-Loop** | **Decima (10th) Deca** |
 
-| **SHARED ATOM** | **CO-TYPE** |
-|:---------------:|:-----------:|
-| **Co-Reality Type** | RVOML |
-| **Co-Logic Type** | RMVOL |
-| **Co-Imagination Type** | RLVMO |
-| **Co-Valuation Type** | ORVML |
+## Nicknames
 
 | **ARCH NICKNAME** | **SEC. ARCH. NICK.** | **ALT. NICKNAME** |
 |:-----------------:|:--------------------:|:-----------------:|
@@ -40,10 +39,14 @@ toc_sticky: true
 
 &lt;Lorem ipsum dolor...&gt;
 
-# Archetype Spotlight: XXXX
+## Archetype Spotlight: XXXX
 
 &lt;Lorem ipsum dolor...&gt;
 
-# Secondary Archetype Spotlight: XXXX
+## Secondary Archetype Spotlight: XXXX
+
+&lt;Lorem ipsum dolor...&gt;
+
+# EXTRA: Co-Types Table
 
 &lt;Lorem ipsum dolor...&gt;

@@ -8,6 +8,8 @@ toc_sticky: true
 
 # At a Glance
 
+## Atoms
+
 | **ATOM** | **ATOM SUBTYPE** | **NICKNAME** |
 |:--------:|:----------------:|:------------:|
 | **1V**<br>Mutual Valuation | **1V-2**<br>Public 1V | "Idealist" |
@@ -15,6 +17,8 @@ toc_sticky: true
 | **3O**<br>Egocentric Optimization | **-** | "Primper" |
 | **4R**<br>Withdrawn Reality | **4R-5**<br>Deficient 4R | "Pretender" |
 | **5L**<br>Apathetic Logic | **5L-4**<br>Deficient 5L | "Defeatist" |
+
+## Interactions
 
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
@@ -25,12 +29,7 @@ toc_sticky: true
 | **Subjection De-Elevation** | **1V-to-5L** | "Ferocity" |
 | **Motivation** | **MR-Bypass** | **Secunda (2nd) Deca** |
 
-| **SHARED ATOM** | **CO-TYPE** |
-|:---------------:|:-----------:|
-| **Co-Reality Type** | OMVRL |
-| **Co-Logic Type** | VOMRL |
-| **Co-Imagination Type** | VMLRO |
-| **Co-Valuation Type** | VMROL |
+## Nicknames
 
 | **ARCH NICKNAME** | **SEC. ARCH. NICK.** | **ALT. NICKNAME** |
 |:-----------------:|:--------------------:|:-----------------:|
@@ -40,10 +39,14 @@ toc_sticky: true
 
 &lt;Lorem ipsum dolor...&gt;
 
-# Archetype Spotlight: XXXX
+## Archetype Spotlight: XXXX
 
 &lt;Lorem ipsum dolor...&gt;
 
-# Secondary Archetype Spotlight: XXXX
+## Secondary Archetype Spotlight: XXXX
+
+&lt;Lorem ipsum dolor...&gt;
+
+# EXTRA: Co-Types Table
 
 &lt;Lorem ipsum dolor...&gt;

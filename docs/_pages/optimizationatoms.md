@@ -38,6 +38,8 @@ Types with 1O "compensate" for their poor self-image by outwardly validating it 
 
 ## Permissive-Private 1O / "Curation" (Coretype)
 
+The combination of a Permissive Unit and a Private Unit forms the 1O subtype nicknamed **Curation**. Its representative core types are **OLMVR**, **OLVMR**, **OMLRV**, **OMRLV**, **ORMVL**, **ORVML**, **OVLRM**, and **OVRLM**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Much like how a social media user curates their social media feed to get only things they like on their Recommended page, individuals with Curation curate their hunger for outside influence to only receive information that they enjoy. Thus, their compensation takes the form of actively seeking out information and knowledge that validates who they are. This is not, however, a method to get better, but as a method to assure them that it's OK to be broken, and that it's OK to be unhealthy. &lt;Lorem ipsum dolor...&gt;
@@ -45,6 +47,8 @@ Much like how a social media user curates their social media feed to get only th
 &lt;Lorem ipsum dolor...&gt;
 
 ## Recipient-Impervious 1O / "Strategy" (Neotype)
+
+The combination of a Recipient Unit and an Impervious Unit forms the 1O subtype nicknamed **Strategy**. Its representative core types are **OLMRV**, **OLVRM**, **OMLVR**, **OMRVL**, **ORMLV**, **ORVLM**, **OVLMR**, and **OVRML**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -57,6 +61,8 @@ It is important to note, however, that because one of their Human Units is Recip
 &lt;Lorem ipsum dolor...&gt;
 
 ## Natural-Deficient 1O / "Confidence" (Countertype)
+
+The combination of a Natural Unit and a Deficient Unit forms the 1O subtype nicknamed **Confidence**. Its representative core types are **OLRMV**, **OLRVM**, **OMVLR**, **OMVRL**, **ORLMV**, **ORLVM**, **OVMLR**, and **OVMRL**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -76,6 +82,8 @@ Because 2O types don't care about how others perceive them, this gives them a sp
 
 ## Authentic-Deficient 2O / "Obstruction" (Coretype)
 
+The combination of an Authentic Unit and a Deficient Unit forms the 2O subtype nicknamed **Obstruction**. Its representative core types are **LORMV**, **LORVM**, **MOVLR**, **MOVRL**, **ROLMV**, **ROLVM**, **VOMLR**, and **VOMRL**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Individuals with Obstruction exhibit manipulation through a "relegation" of duties that involve their Deficient Units to others in the form of manipulative helplessness. Whenever they feel stuck with a problem that must involve their Deficient Unit, they are quick to turn to others and be like, "Hey, you! Do this for me, willya?" This is called Obstruction because the individual feels as though they don't *have* to be skilled in their Deficient Unit since they don't care what others think, thus obstructing their ability to get anything meaningful done with said Unit.
@@ -84,6 +92,8 @@ Individuals with Obstruction exhibit manipulation through a "relegation" of duti
 
 ## Uninhibited-Private 2O / "Bravado" (Neotype)
 
+The combination of an Uninhibited Unit and a Private Unit forms the 2O subtype nicknamed **Bravado**. Its representative core types are **LOMVR**, **LOVMR**, **MOLRV**, **MORLV**, **ROMVL**, **ROVML**, **VOLRM**, and **VORLM**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Individuals with Bravado exhibit manipulation thanks to a bold and dynamic façade that masks who they truly are on the inside, thus preventing them from building any meaningful connections. It's as if the individual says to the world: "You don't deserve to know who I truly am." &lt;Lorem ipsum dolor...&gt;
@@ -91,6 +101,8 @@ Individuals with Bravado exhibit manipulation thanks to a bold and dynamic faça
 &lt;Lorem ipsum dolor...&gt;
 
 ## Processed-Impervious 2O / "Industriousness" (Countertype)
+
+The combination of a Processed Unit and an Impervious Unit forms the 2O subtype nicknamed **Industriousness**. Its representative core types are **LOMRV**, **LOVRM**, **MOLVR**, **MORVL**, **ROMLV**, **ROVLM**, **VOLMR**, and **VORML**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -110,11 +122,15 @@ It is important to note this for 3O types: **they do not always want to be seen 
 
 ## Public-Deficient 3O / "Humility" (Coretype)
 
+The combination of a Public Unit and a Deficient Unit forms the 3O subtype nicknamed **Humility**. Its representative core types are **LROMV**, **LROVM**, **MVOLR**, **MVORL**, **RLOMV**, **RLOVM**, **VMOLR**, and **VMORL**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Individuals with Humility "primp" their own self-image by making it seem like they are inexperienced individuals thanks to their Deficient Unit, when in actuality, it is actually a "humility" born of selfishness! &lt;Lorem ipsum dolor...&gt;
 
 ## Uninhibited-Recipient 3O / "Subservience" (Neotype)
+
+The combination of an Uninhibited Unit and a Recipient Unit forms the 3O subtype nicknamed **Subservience**. Its representative core types are **LMOVR**, **LVOMR**, **MLORV**, **MROLV**, **RMOVL**, **RVOML**, **VLORM**, and **VROLM**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -125,6 +141,8 @@ Individuals with Subservience "primp" their own self-image by appearing faithful
 I hope that you've noticed that this subtype has a Recipient Unit, which is a reluctant follower of outside systems or ideals. And you are right to notice this! At the end of the day, individuals with Subservience feel as if they have no other choice but to appear trustworthy to *anyone* or *anything*, even authority figures that may seem completely immoral or illegal. They are completely desperate for trust and security, so much so that they are willing to sacrifice everything just to be faithful to *someone*, in the hopes that they will be loved and cared for.
 
 ## Processed-Permissive 3O / "Diligence" (Countertype)
+
+The combination of a Processed Unit and a Permissive Unit forms the 3O subtype nicknamed **Diligence**. Its representative core types are **LMORV**, **LVORM**, **MLOVR**, **MROVL**, **RMOLV**, **RVOLM**, **VLOMR**, and **VROML**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -144,6 +162,8 @@ Just like other Optimization Atoms, the other main component can sway either way
 
 ## Uninhibited-Natural 4O / "Dynamism" (Coretype)
 
+The combination of an Uninhibited Unit and a Natural Unit forms the 4O subtype nicknamed **Dynamism**. Its representative core types are **LMVOR**, **LVMOR**, **MLROV**, **MRLOV**, **RMVOL**, **RVMOL**, **VLROM**, and **VRLOM**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Dynamism is the most outwardly bold and dynamic Body Type out of all of them, and is completely unapologetic about everything they do. In fact, this is the Body Type that comes to mind when people think of 4O. &lt;Lorem ipsum dolor...&gt;
@@ -152,6 +172,8 @@ Dynamism is the most outwardly bold and dynamic Body Type out of all of them, an
 
 ## Authentic-Permissive 4O / "Tension" (Neotype)
 
+The combination of an Authentic Unit and a Permissive Unit forms the 4O subtype nicknamed **Tension**. Its representative core types are **LMROV**, **LVROM**, **MLVOR**, **MRVOL**, **RMLOV**, **RVLOM**, **VLMOR**, and **VRMOL**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Because of these individuals' self-confidence, they are able to appear as if they can be contradictory with themselves however they please, including indulging in things that may go against their Authentic Unit. With this, they may appear to be 5O individuals at first (after all, 5O is built on hypocrisy), but keep in mind: these individuals are self-assured in their image unlike 5O users, who fluctuate between self-confidence and insecurity.
@@ -159,6 +181,8 @@ Because of these individuals' self-confidence, they are able to appear as if the
 &lt;Lorem ipsum dolor...&gt;
 
 ## Public-Impervious 4O / "Superficiality" (Countertype)
+
+The combination of a Public Unit and an Impervious Unit forms the 4O subtype nicknamed **Superficiality**. Its representative core types are **LRMOV**, **LRVOM**, **MVLOR**, **MVROL**, **RLMOV**, **RLVOM**, **VMLOR**, and **VMROL**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -192,6 +216,8 @@ There is one very important thing I would like to go over to clear up any confus
 
 ## Authentic-Recipient 5O / "Duplicity" (Coretype)
 
+The combination of an Authentic Unit and a Recipient Unit forms the 5O subtype nicknamed **Duplicity**. Its representative core types are **LMRVO**, **LVRMO**, **MLVRO**, **MRVLO**, **RMLVO**, **RVLMO**, **VLMRO**, and **VRMLO**. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 Duplicity is perhaps *the* subtype that comes to mind when most people think of 5O, as it wholly fits the literal definition of a double life. It is a *separation of life itself*, making two completely different and distinct halves where one is Authentic and the other is Recipient. &lt;Lorem ipsum dolor...&gt;
@@ -199,6 +225,8 @@ Duplicity is perhaps *the* subtype that comes to mind when most people think of 
 &lt;Lorem ipsum dolor...&gt;
 
 ## Public-Private 5O / "Secrecy" (Neotype)
+
+The combination of a Public Unit and a Private Unit forms the 5O subtype nicknamed **Secrecy**. Its representative core types are **LRMVO**, **LRVMO**, **MVLRO**, **MVRLO**, **RLMVO**, **RLVMO**, **VMLRO**, and **VMRLO**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 
@@ -211,6 +239,8 @@ Recall that a museum display metaphor was used to describe the 4O body type Supe
 &lt;Lorem ipsum dolor...&gt;
 
 ## Processed-Natural 5O / "Specialization" (Countertype)
+
+The combination of a Processed Unit and a Natural Unit forms the 5O subtype nicknamed **Specialization**. Its representative core types are **LMVRO**, **LVMRO**, **MLRVO**, **MRLVO**, **RMVLO**, **RVMLO**, **VLRMO**, and **VRLMO**. &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
 

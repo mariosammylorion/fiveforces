@@ -1,14 +1,14 @@
 ---
-title: Motivations, Decas, and Co-Types
-permalink: /theory/interactions/motivations/
+title: Motivations and Decas
+permalink: /theory/interactions/motivations-and-decas/
 toc: true
-toc_label: Motivations, Decas, and Co-Types
+toc_label: Motivations and Decas
 toc_sticky: true
 ---
 
-# Motivations
-
 The mechanism of the Complementary and Clashing Forces can be thought of as information about oneself and the world bouncing to and from each other, with each Force processing different types of information about the input. Complementary Forces process input and transfers it to a higher Atom for further processing, while Clashing ones process it and transfer it to a lower one. With each Atom, depending on what Forces are involved, different interpretations of the input can result in wildly different outputs, so much so that different types have different ways of interpreting what they gather from themselves and their surroundings.
+
+# Motivations
 
 Because these Forces follow simple patterns of transferring information, they can be mapped into a "pathway" of information called a **motivation.** It is called as such because, depending on the route, the individual can possess a different reason for existence, something that keeps them motivated to continue living. These motivations are not born from fear or insecurity, but from the innate human desire to survive. Therefore, motivations form the basis of groups of types that share these reasons for living called **Decas**, which is touched upon in a later section.
 
@@ -217,12 +217,3 @@ To Duodecima types, there is nothing more important than their values. They prou
 &lt;Lorem ipsum dolor...&gt;
 
 Because of their evangelicalism, Duodecima types are by far the most attention-seeking types in the entire Five Forces system. In fact, one might consider them "attention whores." And in a way, that is unfortunately true. They do desire attention for their values, and they generally don't mind if it's good or bad attention (unless it's a 1O or 3O Duodecima type, of course). All that matters to them is getting their values out to others in a way that makes them feel seen and heard...even if others are unreceptive or even hostile towards them. Duodecima types recognize that you cannot please everyone, but it's worth every shot.
-
-# Co-Types
-
-**Unorganized thoughts**
-- Types that share three non-Optimization Atoms are co-types in one particular Force, meaning their expression of the Force is identical
-  - Which Force they are co-types in depends on which two elevation/de-elevation mechanics are present and which Atom is common between them
-    - For example, LMORV and LMVRO are co-Reality types since they share L, M, and R Atoms (which forms the Brain and Objection, the two core components of the Force of Reality)
-  - One easy way to tell which Force exactly entails two co-types is to determine which of the four non-Optimization Forces they *don't* have in common
-    - The Force they do not have in common is always the neutral Force of the identical Force; for example, MLVOR and MLVRO share M, L, V, but not R. The neutral Force of R is V, therefore the two types are co-Valuation types

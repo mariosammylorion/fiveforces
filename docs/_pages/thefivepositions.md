@@ -333,6 +333,8 @@ The amount of care that it takes for an Impervious Apathetic Force to be how it 
 
 When an Apathetic Force is paired with a Withdrawn one, it takes on the latter position's characteristic of disappointment. The result is a manifestation in which **the individual internalizes and is envious of others' skills in the Force**. They accept that they cannot ever be good at it, which results in them not understanding others' viewpoints on the Force. The motto of this accent may be, "I *don't understand* others' knowledge." Out of all Apathetic Forces, therefore, Deficient Apathetic Forces are the most grudging, confused, and projective.
 
+I say the word "grudging" lightly, however. This is because not all Deficient Apathetic Forces are malicious. In fact, this grudge can take form in any way. Most notably, it can give way to a "playful" or even "happy" jealousy, one that is filled with support in the form of backhanded compliments and other subtle insults. &lt;Lorem ipsum dolor...&gt;
+
 &lt;Lorem ipsum dolor...&gt;
 
 The jealousy that Deficient Apathetic Forces have towards others that use it may make some individuals confuse it for a Withdrawn Force, and this is quite the important similarity to discuss. Withdrawn Forces are painful partly because they cannot be used to their advantage. Deficient Apathetic Forces also cannot be used productively, but this frustration stems from apathy, not pain. What's more, it is still possible for Withdrawn Forces to generate information (just not non-painfully), while Apathetic Forces cannot generate information at all.
