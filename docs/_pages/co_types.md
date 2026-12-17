@@ -132,3 +132,28 @@ It is important to note that these type relations represent *pairs of types ONLY
 Level 8 co-types are the result of making one Level 3 swap, two Level 2 swaps, and one Level 1 swap. These co-types for MLVRO, for example, are **LORMV**, **LVOMR**, **LVROM**, **OMLVR**, **OVRML**, **RMLOV**, **RMOVL**, and **ROLVM**. Meanwhile, Level 9 co-types are the result of making one Level 3 swap, two Level 2 swaps, and two Level 1 swaps. These co-types for MLVRO are **LMOVR**, **LMROV**, **LORVM**, **OMRVL**.
 
 &lt;Lorem ipsum dolor...&gt;
+
+# Co-Types and Compatibility
+
+Co-types are representations of how "related" or "alike" a pair of types is, with the lower Levels representing types that possess more similar or even the same traits, while higher Level Co-Types feature less or even no shared traits between them. A natural question to ask about this is: does this affect the two types' compatibility with each other? And the answer is, yes, actually. But bear this in mind first: **although any two types can be compatible with each other in the right circumstances, some pairs of types are able to do so more easily than others.**
+
+In fact, we can extend the definition of the Levels from Blocks to the overall relationship they have, even gifting co-types with no name previously with the nickname given to these Levels. We can define them using this table:
+
+| **LEVEL** | **NICKNAME(S)** | **DESCRIPTION** | **NO. OF CO-TYPES** |
+|:---------:|:---------------:|:---------------:|:-------------------:|
+| **Level 0** | **Self** | These co-types are the most alike...because they're the exact same. Same mindset, personality, and demeanor, almost as if one is standing in front of a mirror. | **1** |
+| **Level 1** | **Sibling<br>Brother(-in-Arms)<br>Sister** | These co-types are like lifelong companions. Slightly different, yet alike enough to produce an extremely tight bond. | **2** |
+| **Level 2** | **Cousin** | Though not quite as close as Sibling types, these co-types still allow for high-level relationships. | **3** |
+| **Level 3** | **Relative** | The last types that are *closely* related to each other, these co-types are of great help whenever the higher-Level types are out of reach. | **12** |
+| **Level 4** | **Partner** | This is where the co-types start to become very different. Yet, Partner types complement each other in a way that allows for vast personal growth. | **15** |
+| **Level 5** | **Friend** | Another kind of co-type that allows for both parties to flourish, but not quite as strong as Partner types. Present in times of need. | **14** |
+| **Level 6** | **Colleague** | These co-types make for great "co-workers" or casual buddies, but they may struggle with establishing deeper connections. | **37** |
+| **Level 7** | **Acquaintance** | Due to the distance between them, it's hard for these co-types to find common ground, but there tends to be a mutual respect for one another. | **24** |
+| **Level 8** | **Stranger** | With almost nothing in common, it's as if any relationships with these co-types seemingly just don't exist, but are still very much possible. | **8** |
+| **Level 9** | **Rival** | These co-types cannot help but be at constant war with each other, with seemingly nothing to agree on. Relationships like these are high risk, high reward. | **4** |
+
+&lt;Lorem ipsum dolor...&gt;
+
+**When it comes to fostering romantic or platonic relationships that offer the most personal growth, Levels 4 and 5 are considered the "sweet spot."** &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;

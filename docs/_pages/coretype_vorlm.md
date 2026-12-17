@@ -49,4 +49,57 @@ toc_sticky: true
 
 # EXTRA: Co-Types Table
 
-&lt;Lorem ipsum dolor...&gt;
+| **CO-TYPE NAME** | **CO-TYPES** |
+|:----------------:|:------------:|
+| **LEVEL 0** | **SELF** |
+| Identity | VORLM |
+| **LEVEL 1** | **SIBLINGS** |
+| Co-Brain | MORLV |
+| Co-Heart | VOLRM |
+| **LEVEL 2** | **COUSINS** |
+| Co-Objection | LORVM |
+| Co-Subjection | VOMLR |
+| Co-Body | MOLRV |
+| **LEVEL 3** | **RELATIVES** |
+| Co-Reality | OVRLM |
+| Co-Logic | VMRLO |
+| Co-Imagination | VLROM |
+| Co-Valuation | VROLM |
+| Reality-Anchor | LORMV<br>MORVL |
+| Logic-Anchor | MOVLR<br>ROMLV |
+| Imagination-Anchor | LOVRM<br>ROLVM |
+| Valuation-Anchor | VOLMR<br>VOMRL |
+| **LEVEL 4** | **PARTNERS** |
+| Co-Abstraction | ROVLM |
+| Co-Concretion | VORML |
+| Co-Pole | LOMVR |
+| Shifted Co-Brain | MVRLO<br>OMRLV |
+| Shifted Co-Heart | VLORM<br>VRLOM |
+| Co-Reality + Co-Heart | OVLRM |
+| Co-Logic + Co-Heart | VMLRO |
+| Co-Imagination + Co-Brain | MLROV |
+| Co-Valuation + Co-Brain | MROLV |
+| Misc. | LOMRV<br>MOLVR<br>MOVRL<br>ROLMV |
+| **LEVEL 5** | **FRIENDS** |
+| Shifted Co-Objection | LVROM<br>OLRVM |
+| Shifted Co-Subjection | VMOLR<br>VRMLO |
+| Co-Reality + Co-Subjection | OVMLR |
+| Co-Logic + Co-Objection | LMRVO |
+| Co-Imagination + Co-Subjection | VLMOR |
+| Co-Valuation + Co-Objection | LROVM |
+| Misc. | LOVMR<br>MLORV<br>MRLOV<br>MVLRO<br>OMLRV<br>ROMVL |
+| **LEVEL 6** | **COLLEAGUES** |
+| Co-Plane | ROVML |
+| Shifted Co-Abstraction | ORVLM<br>RVOLM |
+| Shifted Co-Concretion | VLRMO<br>VMROL |
+| Misc. | LMROV<br>LMVRO<br>LROMV<br>LRVOM<br>LVORM<br>LVRMO<br>MLRVO<br>MLVOR<br>MROVL<br>MRVLO<br>MVOLR<br>MVROL<br>OLRMV<br>OLVRM<br>OMRVL<br>OMVLR<br>ORLVM<br>ORMLV<br>OVLMR<br>OVMRL<br>RLMOV<br>RLOVM<br>RMLVO<br>RMOLV<br>RVLOM<br>RVMLO<br>VLMRO<br>VLOMR<br>VMLOR<br>VMORL<br>VRLMO<br>VRMOL |
+| **LEVEL 7** | **ACQUAINTANCES** |
+| Co-Reality + Co-Concretion | OVRML |
+| Co-Logic + Co-Abstraction | RMVLO |
+| Co-Imagination + Co-Abstraction | RLVOM |
+| Co-Valuation + Co-Concretion | VROML |
+| Misc. | LMORV<br>LMOVR<br>LRMOV<br>LRMVO<br>LVMOR<br>LVMRO<br>MLOVR<br>MLVRO<br>MRLVO<br>MRVOL<br>MVLOR<br>MVORL<br>OLMRV<br>OLMVR<br>OMLVR<br>OMVRL<br>ORLMV<br>RLOMV<br>RMLOV<br>RVLMO |
+| **LEVEL 8** | **STRANGERS** |
+| Misc. | LMVOR<br>LRVMO<br>LVOMR<br>OLVMR<br>ORMVL<br>RLMVO<br>RMOVL<br>RVMOL |
+| **LEVEL 9** | **RIVALS** |
+| Misc. | ORVML<br>RLVMO<br>RMVOL<br>RVOML |
