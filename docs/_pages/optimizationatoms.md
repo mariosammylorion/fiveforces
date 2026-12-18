@@ -210,7 +210,7 @@ It is of note that the very nature of 5O is contradictory and hypocritical. In f
 
 &lt;Lorem ipsum dolor...&gt;
 
-There is one very important thing I would like to go over to clear up any confusion one might have with 5O: remember, the 5O's double life is purely psychological. **Just because an individual has 5O does NOT mean that they possess a literal double life!** It is a very common occurrence, but is absolutely not a requirement. &lt;Lorem ipsum dolor...&gt;
+There is one very important thing I would like to go over to clear up any confusion one might have with 5O: remember, the 5O's double life is purely psychological. **Just because an individual has 5O does NOT mean that they possess a literal double life!** It is a very common occurrence, but is absolutely not a requirement. In fact, I have noticed that throughout my journey of typing people and characters that many of them do not possess something that could even be considered a "double life." But I attribute this to the circumstances that people lived in, where it was much harder to do so. But now with the advent of the Internet, it is easier than ever for 5O types to finally obtain the double life that their psyche needs.
 
 &lt;Lorem ipsum dolor...&gt;
 

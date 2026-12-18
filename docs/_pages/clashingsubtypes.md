@@ -90,6 +90,10 @@ The combination of 1M and 4R forms the subtype of **Chagrin**; its representativ
 
 &lt;Lorem ipsum dolor...&gt;
 
+It is now in which I share perhaps the greatest strength this subtype possesses. Chagrin types always have the impression that, to put it one way, reality sucks. But its healthier representatives figure that it really doesn't have to be that way. And so, they mobilize themselves to churn out ideas that eventually make their way into reality, thus changing the world to suit their needs. Some even go a step further to not only better *their* lives, but the lives of others as well. In general, I think the healthiest ways to deal with inescapable pain is to turn that pain into genuine, positive change.
+
+&lt;Lorem ipsum dolor...&gt;
+
 ## 1R-to-4M / "Uncertainty"
 
 The combination of 1R and 4M forms the subtype of **Uncertainty**; its representative core types are **RLOMV**, **RLVMO**, **ROLMV**, **ROVML**, **RVLMO**, and **RVOML**. Mutual Reality gives all of its types complete mastery over the realm of what has existed and does exist, while Withdrawn Imagination creates a fear of what could or will exist in the future. However, combining them produces a weird effect: the individual is so caught up in the past and present reality that their 4M is almost completely drowned out by all the noise. This produces perhaps the most future-blind individuals in the entire Five Forces system, so much so that they cannot even deduce what will happen to them a mere second later.
@@ -188,7 +192,7 @@ The combination of 2V and 3L forms the subtype of **Denomination**; its represen
 
 ## 2M-to-4R / "Zealotry"
 
-The combination of 2M and 4R forms the subtype of **Zealotry**; its representative core types are **LMORV**, **LMVRO**, **OMLRV**, **OMVRL**, **VMLRO**, and **VMORL**. producing the most outwardly zealous individuals. But how? Selfless Imagination can be a powerful tool in using others' dreams and concepts to change the entire world. But Withdrawn Reality can be an equal influence on the psyche, fueling their fear of the past and current world. Because these dreams are so special to those of this system, they use them to combat reality itself through their endless promotion and willingness to defend these visions at all costs. They feel as if being an asshole, so to say, about these ideas is the only way to win against a world that is out to get them.
+The combination of 2M and 4R forms the subtype of **Zealotry**; its representative core types are **LMORV**, **LMVRO**, **OMLRV**, **OMVRL**, **VMLRO**, and **VMORL**. This subtype produced the most outwardly zealous individuals. But how? Selfless Imagination can be a powerful tool in using others' dreams and concepts to change the entire world. But Withdrawn Reality can be an equal influence on the psyche, fueling their fear of the past and current world. Because these dreams are so special to those of this system, they use them to combat reality itself through their endless promotion and willingness to defend these visions at all costs. They feel as if being an asshole, so to say, about these ideas is the only way to win against a world that is out to get them.
 
 &lt;Lorem ipsum dolor...&gt;
 
