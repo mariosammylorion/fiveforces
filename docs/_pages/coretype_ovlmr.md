@@ -23,7 +23,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Impervious Brain** | **5R-to-3L** | "Possession" |
-| **Permissive Heart** | **4M-to-2V** | "Reliance" |
+| **Recipient Heart** | **4M-to-2V** | "Reliance" |
 | **Body Type** | **Recipient-Impervious 1O** | "Strategy" |
 | **Objection De-Elevation** | **4M-to-5R** | "Detachment" |
 | **Subjection De-Elevation** | **2V-to-3L** | "Denomination" |

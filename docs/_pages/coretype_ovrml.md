@@ -23,7 +23,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Impervious Brain** | **5L-to-3R** | "Gluttony" |
-| **Permissive Heart** | **4M-to-2V** | "Reliance" |
+| **Recipient Heart** | **4M-to-2V** | "Reliance" |
 | **Body Type** | **Recipient-Impervious 1O** | "Strategy" |
 | **Objection De-Elevation** | **3R-to-4M** | "Turfism" |
 | **Subjection De-Elevation** | **2V-to-5L** | "Sappiness" |

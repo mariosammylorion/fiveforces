@@ -23,7 +23,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Uninhibited Brain** | **5L-to-1R** | "Commotion" |
-| **Permissive Heart** | **4M-to-2V** | "Reliance" |
+| **Recipient Heart** | **4M-to-2V** | "Reliance" |
 | **Body Type** | **Uninhibited-Recipient 3O** | "Subservience" |
 | **Objection De-Elevation** | **1R-to-4M** | "Uncertainty" |
 | **Subjection De-Elevation** | **2V-to-5L** | "Sappiness" |

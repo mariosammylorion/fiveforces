@@ -23,7 +23,7 @@ toc_sticky: true
 | **INTERACTION** | **INTERACTION TYPE** | **NICKNAME** |
 |:---------------:|:--------------------:|:------------:|
 | **Authentic Brain** | **3L-to-1R** | "Pedagogy" |
-| **Permissive Heart** | **4M-to-2V** | "Reliance" |
+| **Recipient Heart** | **4M-to-2V** | "Reliance" |
 | **Body Type** | **Authentic-Recipient 5O** | "Duplicity" |
 | **Objection De-Elevation** | **1R-to-4M** | "Uncertainty" |
 | **Subjection De-Elevation** | **2V-to-3L** | "Denomination" |
