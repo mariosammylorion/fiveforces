@@ -48,6 +48,8 @@ toc_sticky: true
 
 &lt;Lorem ipsum dolor...&gt;
 
+In my humble opinion, there is no better individual to infodump to about abstract concepts than those with Permissive 2L. &lt;Lorem ipsum dolor...&gt;
+
 # 3L - Egocentric Logic / "Dissident"
 
 &lt;Lorem ipsum dolor...&gt;

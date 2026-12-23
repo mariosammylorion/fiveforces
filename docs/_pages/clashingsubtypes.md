@@ -324,6 +324,10 @@ The combination of 4M and 5R forms the subtype of **Detachment**; its representa
 
 &lt;Lorem ipsum dolor...&gt;
 
+Because of their detachment from time and space, a common manifestation of this subtype is that these individuals often get the sense that they do not belong in this world. This is not as much of a painful feeling for them as it is a form of accepting that their psyche goes beyond what this world merely has to offer. They do not see themselves as engaged with the past, present, or future, but a secret fourth thing. (This thing doesn't have a name, although we can make a guess: *florp*, perhaps?) &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
+
 ## 4R-to-5M / "Misfortune"
 
 The combination of 4R and 5M forms the subtype of **Misfortune**; its representative core types are **LOVRM**, **LVORM**, **OLVRM**, **OVLRM**, **VLORM**, and **VOLRM**. Life is challenging overall for the Withdrawn Reality type, who is constantly facing the harsh truth of the world around them. The pain becomes even worse if they have Apathetic Imagination, which gives them no way to imagine themselves out of their pain. The result is the closest subtype to representing a real-life disaster magnet. It seems that no matter what they do and no matter how many things they accomplish, bad luck will always be there to kick them in the ass at every single opportunity.

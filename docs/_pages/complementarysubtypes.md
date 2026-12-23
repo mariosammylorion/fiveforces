@@ -162,6 +162,10 @@ I feel like I do not need to explain too much what the main weakness of this sub
 
 &lt;Lorem ipsum dolor...&gt;
 
+But believe it or not, Mischief *does* have healthy manifestations. But how can that be? Well, integration to health doesn't involve erasing their Mischief altogether, but instead *using it for good*. These individuals are able to provoke the right people (that deserve to be provoked) and even dismantle oppressive establishments that stand before them, especially when paired with certain orderings of expressive Atoms in the psyche (which we will get to later). After all, not caring about others' values also means not caring about corrupt or evil ones. No subtypes have to always be negative, and this is especially the case for Mischief.
+
+&lt;Lorem ipsum dolor...&gt;
+
 # Natural (3-to-2)
 
 &lt;Lorem ipsum dolor...&gt;
