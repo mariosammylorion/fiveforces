@@ -56,7 +56,7 @@ Individuals with Strategy subconsciously strategize their deference in order to 
 
 &lt;Lorem ipsum dolor...&gt;
 
-For those with Strategy, their insecurity comes in the sense that they have no role of their own to play in society. In order to feel like a person, they *have* to have a purpose in life, and a reason to be important to the world that they live in. Through their deference to an ideology or role, they are reaching outward and saying, "I need a role to play." It's just like the world is a stage, and they need a character to play as, lest they miss out on the entire show. &lt;Lorem ipsum dolor...&gt;
+For those with Strategy, their insecurity comes in the sense that they have no role of their own to play in society. In order to feel like a person, they *have* to have a purpose in life, and a reason to be important to the world that they live in. Through their deference to an ideology or role, they are reaching outward and saying, "I need a role to play." It's just like the world is a stage, and they need a character to play as, lest they miss out on the entire show. And they do not even care if they end up hating the role; to them, any part of this play is better than not having a part at all.
 
 &lt;Lorem ipsum dolor...&gt;
 
