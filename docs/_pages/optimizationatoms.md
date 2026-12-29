@@ -56,6 +56,10 @@ Individuals with Strategy subconsciously strategize their deference in order to 
 
 &lt;Lorem ipsum dolor...&gt;
 
+For those with Strategy, their insecurity comes in the sense that they have no role of their own to play in society. In order to feel like a person, they *have* to have a purpose in life, and a reason to be important to the world that they live in. Through their deference to an ideology or role, they are reaching outward and saying, "I need a role to play." It's just like the world is a stage, and they need a character to play as, lest they miss out on the entire show. &lt;Lorem ipsum dolor...&gt;
+
+&lt;Lorem ipsum dolor...&gt;
+
 It is important to note, however, that because one of their Human Units is Recipient, it still attaches itself to outside frameworks reluctantly. If the individual had a say in the matter, they would not need to do so. But the individual feels as if they have no choice but to employ a last resort strategy in order to validate themselves and find their place in the world. Hence the name! &lt;Lorem ipsum dolor...&gt;
 
 &lt;Lorem ipsum dolor...&gt;
