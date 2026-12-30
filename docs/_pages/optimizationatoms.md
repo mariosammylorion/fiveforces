@@ -116,7 +116,7 @@ Individuals with Industriousness do not exhibit manipulation in the traditional 
 
 # 3O - Egocentric Optimization / "Primper"
 
-For 2O types, the lack of a tangible Selfless Force gave way to an indifference with how they are perceived by others. Egocentric Optimization, or 3O, creates a gap where an Egocentric Atom is supposed to be. Because they have no expressive Egocentric Force, they do not exhibit any complete selfishness with any one Force, to the point of neither not sharing it nor seeing others who are not with them a lost cause.
+For 2O types, the lack of a tangible Selfless Force gave way to an indifference with how they are perceived by others. Egocentric Optimization, or 3O, creates a gap where an Egocentric Atom is supposed to be. Because they have no expressive Egocentric Force, they do not exhibit any complete selfishness with any one Force, to the point of neither not sharing it nor seeing others who are not with them a lost cause. As such, they feel as if all of their strengths and weaknesses are out in the open, where everyone can see exactly what goes on in their psyche. It's a kind of phenomenon that can best be described as, *"All eyes on me."*
 
 And so, the opposite occurs: 3O types spend a great deal of energy just to perfect their self-image and how others perceive them. They want to be seen in an image that they themselves favor in the eyes of others, and so they work hard to build a persona that may not actually exhibit who they actually are. They can be called "primpers" of this persona, as they are constantly working night and day to perfect it and get it just right. Their own actual self-image, however, can sway either way.
 
